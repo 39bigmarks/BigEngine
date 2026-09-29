@@ -1,4 +1,5 @@
-﻿using BigEngine.Game;
+﻿using BigEngine.Editor.GUI;
+using BigEngine.Game;
 using BigEngine.Types;
 using Raylib_cs;
 
@@ -28,9 +29,9 @@ namespace BigEngine.Engine
 
             Raylib.ClearBackground(FrameManager.currentFrame.clearColor);
 
+
             Raylib.DrawGrid(10, 1);
 
-            ShaderSettings.UpdateShaders(camera);
             for (int i = 0; i < FrameManager.currentFrame.objects.Count; i++)
             {
                 IObject obj = FrameManager.currentFrame.objects[i];
@@ -40,6 +41,7 @@ namespace BigEngine.Engine
             }
 
             Raylib.EndMode3D();
+            GUIManager.Draw();
             Raylib.EndTextureMode();
         }
 

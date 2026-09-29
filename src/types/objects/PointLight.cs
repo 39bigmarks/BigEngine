@@ -6,6 +6,7 @@ namespace BigEngine.Types
 {
     internal class PointLight : IObject
     {
+        public string name { get; set; } = "Point Light";
         public bool enabled { get; set; } = true;
 
         public Vector3 position = Vector3.Zero;

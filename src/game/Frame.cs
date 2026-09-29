@@ -12,8 +12,9 @@ namespace BigEngine.Game
         public List<IObject> objects = [];
         public List<Camera3D> cameras = [];
         private List<Renderer> renderers = [];
-        //public static Shader fisheyeShader = Raylib.LoadShader(null, "resources/shaders/post process/fisheye.glsl");
-        //public static int timeLoc;
+        public static Shader shader = Raylib.LoadShader(null, "resources/shaders/post process/perspective.glsl");
+        public static int timeLoc;
+        public static int resoLoc;
 
         // add destroy queue later
 
@@ -25,9 +26,10 @@ namespace BigEngine.Game
 
         public void Load()
         {
-            //timeLoc = Raylib.GetShaderLocation(fisheyeShader, "time");
+            timeLoc = Raylib.GetShaderLocation(shader, "time");
+            resoLoc = Raylib.GetShaderLocation(shader, "resolution");
 
-            if(cameras.Count > 0)
+            if (cameras.Count > 0)
             {
                 for (int i = 0; i < objects.Count; i++)
                     objects[i].Load();
@@ -47,11 +49,13 @@ namespace BigEngine.Game
                 renderers[0].DrawToRenderTexture();
 
                 Raylib.BeginDrawing();
+                if(BigEngine.postProcess) Raylib.BeginShaderMode(shader);
                 
-                //if(BigEngine.srgb) Raylib.BeginShaderMode(fisheyeShader);
-                //Raylib.SetShaderValue(fisheyeShader, timeLoc, BigEngine.timer, ShaderUniformDataType.Float);
+                Raylib.SetShaderValue(shader, timeLoc, BigEngine.timer, ShaderUniformDataType.Float);
+                Raylib.SetShaderValue(shader, resoLoc, new Vector2(Raylib.GetScreenWidth(), Raylib.GetScreenHeight()), ShaderUniformDataType.Vec2);
                 Raylib.DrawTextureRec(renderers[0].renderTexture.Texture, renderers[0].rec, renderers[0].rec.Position, Color.White);
-                //if(BigEngine.srgb) Raylib.EndShaderMode();
+                
+                if(BigEngine.postProcess) Raylib.EndShaderMode();
                 Raylib.EndDrawing();
             }
             else

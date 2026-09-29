@@ -3,6 +3,7 @@ namespace BigEngine.Types
 {
     internal interface IObject
     {
+        public string name { get; set; }
         public bool enabled { get; set; }
         public virtual void Update() { }
         public virtual void UpdateGizmos(Camera3D camera) { }

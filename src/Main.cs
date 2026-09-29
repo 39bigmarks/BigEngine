@@ -10,13 +10,13 @@ namespace BigEngine
         public static int windowWidth = 1280;
         public static int windowHeight = 720;
         public static float timer = 0;
-        public static bool srgb = true;
+        public static bool postProcess = true;
 
         internal static void Main(string[] args)
         {
             Raylib.SetTraceLogLevel(TraceLogLevel.Warning);
 
-            Raylib.SetConfigFlags(ConfigFlags.VSyncHint);
+            Raylib.SetConfigFlags(ConfigFlags.VSyncHint | ConfigFlags.ResizableWindow);
             Raylib.InitWindow(windowWidth, windowHeight, "BigEngine");
 
             Raylib.SetTargetFPS(60);
