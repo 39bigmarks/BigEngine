@@ -10,7 +10,7 @@ author = "bigmark"
 version = '0.1.0'
 
 extensions = [
-    "myst_parser"
+    "myst_parser",
     "bigslexer",
 ]
 myst_heading_anchors = 3
