@@ -354,10 +354,10 @@ Moves the object attached to the behavior.
 - `posXZ`: Moves by the X and Z axes.
 - `posYZ`: Moves by the Y and Z axes.
 #### Usage:
-- `rot +1` - Adds 1 to every axis.<br>
-- `rot -1` - Subtracts 1 from every axis.<br>
-- `rotX *3` - Multiplies the X axis by 3.<br>
-- `rotYZ *5` - Multiplies Y and Z axes by 5.<br>
+- `move +1` - Adds 1 to every axis.<br>
+- `move -1` - Subtracts 1 from every axis.<br>
+- `moveX *3` - Multiplies the X axis by 3.<br>
+- `moveYZ *5` - Multiplies Y and Z axes by 5.<br>
 
 <a id="rot"></a>
 ### `rot`
