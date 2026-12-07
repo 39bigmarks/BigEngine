@@ -324,8 +324,9 @@ A reference for every keyword you can currently use.
 
 <a id="log"></a>
 ### `log`
-Logs a message in the console.
+Logs text to the console.
 #### Aliases:
+- `log`: Logs a message in the console.
 - `logwarn`: Logs a warning in the console.
 - `logerr`: Logs an error in the console.
 #### Usage:
