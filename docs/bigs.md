@@ -213,7 +213,7 @@ If the value is a number, instead of using `=`, you could use any of the followi
 With this, a very simple coin system could look like:
 
 ```bigs
---properties
+--parameters
 // Create $coins and initialize it to 0.
 hidden $coins =0
 
