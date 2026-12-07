@@ -7,7 +7,7 @@ BigEngine is a cross-platform, 2D and 3D game/software engine written in C# and 
 <span>
 
 ![GitHub License](https://img.shields.io/github/license/39bigmarks/BigEngine?style=for-the-badge)
-![Static Badge](https://img.shields.io/badge/Status-Design%20abc-blue?style=for-the-badge)
+![Static Badge](https://img.shields.io/badge/Status-Designing%20-blue?style=for-the-badge)
 
 </span>
 
@@ -19,11 +19,12 @@ BigEngine is a cross-platform, 2D and 3D game/software engine written in C# and 
 - **Feature-packed:** Include many built-in visual effects and other resources for developers to use out of the box while maintaining a small-ish file size.
 - **Fast:** Offer very minimal wait times in general (from starting the editor up to building the game) for a better and faster experience.
 - **Customizable:** Allow for extensive customization of the editor with things like themes and layouts, along with editor automation.
-- **:** Offer a well-documented internal API that can be expanded upon with ease.
+- **Documented:** Offer a well-documented internal API that can easily be expanded upon.
 
 ## Feature Roadmap
 - [ ] Hub screen to list projects and change versions
 - [ ] Efficient and self-explanatory workflow and engine architecture
+- [x] Engine-specific Scripting language
 - [ ] Visual Scripting (C# interchangable)
 - [ ] Material Layering System
 - [ ] Shader Nodes (GLSL interchangeable)
