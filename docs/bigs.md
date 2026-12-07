@@ -1,22 +1,35 @@
 # Bigs — Engine-specific Scripting Language
 
-> [!WARNING]
-> Most of this is subject to change, as it's still in the designing phase. Take it all with a grain of salt.
+---
+
+<h3 style="color:yellow">WARNING</h3>
+Most of this is subject to change, as it's still in the designing phase. Take it all with a grain of salt.
+
+---
 
 **Bigs** is BigEngine's primary text-based scripting language.<br>
 It's how you have control over objects in BigEngine.<br>
 
 In BigEngine, these are called "**Behaviors**", and are attached to objects.<br>
 
-> [!TIP]
-> Bigs is almost completely **case insensitive**, but the elements that _are_ case sensitive will be mentioned as such.
+---
+
+<h3 style="color:lightgreen">TIP</h3>
+Bigs is almost completely **case insensitive**, but the elements that _are_ case sensitive will be mentioned as such.
+
+---
 
 Every behavior file adapts to what kind of object it's attached to. For example, a Prop will have different features compared to a Light. Props don't have a built-in "strength" value, but Lights do.
 
 Fun fact: I chose the name "Bigs" cause I thought it was funny and sounds like Skips from Regular Show.
 
-> [!NOTE]
-> These docs are written assuming you have at least a little bit of knowledge about writing code. If you don't, don't worry! I try not to get too lost in the sauce.
+---
+
+<h3 style="color:lightblue">NOTE</h3>
+`//` is the prefix for a comment, but it can only be added at the beginning of lines.<br>
+These docs are written assuming you have at least a little bit of knowledge about writing code. If you don't, don't worry! I try not to get too lost in the sauce.
+
+---
 
 One more important thing to note, there is no indentation in Bigs. It is all inline.
 
@@ -118,9 +131,13 @@ A simple Hello World behavior would look like this:
 log Hello World!
 ```
 
-> [!TIP]
-> `//` is the prefix for a comment, but it can only be added at the beginning of lines.<br>
-> They are ignored by the application, and can be used to document your code.
+---
+
+<h3 style="color:lightgreen">TIP</h3>
+`//` is the prefix for a comment, but it can only be added at the beginning of lines.<br>
+They are ignored by the application, and can be used to document your code.
+
+---
 
 The `log` keyword is used to print messages to the console.
 
@@ -174,8 +191,12 @@ For example, for an interaction key like E, you could do:
 if keypress E: log Interaction detected!
 ```
 
-> [!NOTE]
-> For user input, these `if` statements always need to run in the `--update` section, so that it can always perform the comparison.
+---
+
+<h3 style="color:lightblue">NOTE</h3>
+For user input, these `if` statements always need to run in the `--update` section, so that it can always perform the comparison.
+
+---
 
 Now this will only log "Interaction detected!" when you press the E key at any time.
 
