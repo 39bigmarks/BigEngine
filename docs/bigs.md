@@ -87,7 +87,7 @@ One more important thing to note, there is no indentation in Bigs. It is all inl
 Create a file in your Assets folder named `Behavior.bigs`, or `Behaviour.bigs` if you're not american. See, I'm inclusive!<br>
 When you're ready to begin, open it up in the text editor of your choosing.
 
-One good text editor is [Notepad++](https://notepad-plus-plus.org/){:target="_blank"}.
+One good text editor is <a href="https://notepad-plus-plus.org/" target="_blank">Notepad++</a>.
 
 Behaviors are structured into **3 sections**, written as follows:
 
