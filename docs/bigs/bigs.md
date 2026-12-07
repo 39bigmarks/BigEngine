@@ -11,7 +11,7 @@ In BigEngine, these are called "**Behaviors**", and are attached to objects.<br>
 > [!TIP]
 > Bigs is almost completely **case insensitive**, but the elements that _are_ case sensitive will be mentioned as such.
 
-Every behavior adapts to what kind of object it's attached to. For example, a Prop will have different features compared to a Light. Props don't have a built-in "strength" value, but Lights do.
+Every behavior file adapts to what kind of object it's attached to. For example, a Prop will have different features compared to a Light. Props don't have a built-in "strength" value, but Lights do.
 
 Fun fact: I chose the name "Bigs" cause I thought it was funny and sounds like Skips from Regular Show.
 
