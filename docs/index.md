@@ -1,6 +1,4 @@
 # BigEngine Documentation
-### Welcome to BigEngine!
-
 ```{toctree}
 :maxdepth: 2
 
@@ -8,6 +6,8 @@ installation
 usage
 api
 ```
+
+### Welcome to BigEngine!
 
 BigEngine is a cross-platform, 2D/3D game and general software engine designed to be simple for beginners, and fairly powerful for advanced users.
 
