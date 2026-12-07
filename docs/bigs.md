@@ -396,19 +396,24 @@ Scales the object attached to the behavior.
 <a id="if"></a>
 ### `if`
 Fires an action depending on a condition.
-Usage: `if condition: action`<br>
-Example: `if @posY >0: moveY -0.05`<br>
+#### Usage:
+`if condition: action`<br>
+#### Example:
+`if @posY >0: moveY -0.05`<br>
 
 <a id="inline"></a>
 ### `inline`
 Fires a series of actions separated by `&&`.
-Usage: `inline action && action && ...`<br>
-Example: `inline moveX +5 && log Moved 5 spaces rightwards.`
+#### Usage:
+`inline action && action && ...`<br>
+#### Example:
+`inline moveX +5 && log Moved 5 spaces rightwards.`
 
 <a id="quit"></a>
 ### `quit`
 Closes the application.
-Usage: `quit`<br>
+#### Usage:
+`quit`<br>
 
 ---
 
