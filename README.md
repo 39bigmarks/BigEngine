@@ -32,8 +32,7 @@ BigEngine is a cross-platform, 2D and 3D game/software engine written in C# and 
 - [ ] Built-in Realtime PBR Support
 - [ ] Built-in [Radiance Cascades](https://radiance-cascades.com/)
 - [ ] Built-in Post Processing effects
-- [ ] Built-in Voxelized Physically-Based Audio
-- [ ] HTRF
+- [ ] Built-in Voxelized & HTRF Physically-Based Audio
 - [ ] Simple and self explanatory UI using [ImGUI](https://github.com/ocornut/imgui)
 - [ ] Editor Customizability (e.g. swappable themes, layouts, etc.) using [GtkSharp](https://github.com/GtkSharp/GtkSharp)
 - [ ] Audio Mixing/Effects
