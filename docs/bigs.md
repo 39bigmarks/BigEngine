@@ -415,6 +415,7 @@ Closes the application.
 #### Usage:
 `quit`<br>
 
+
 ---
 
 <a id="built-in-params"></a>
