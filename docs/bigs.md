@@ -94,6 +94,7 @@ One more important thing to note, there is no indentation in Bigs. It is all inl
 
 </details>
 
+---
 ## Getting started
 
 Create a file in your Assets folder named `Behavior.bigs`, or `Behaviour.bigs` if you're not american. See, I'm inclusive!<br>
@@ -124,6 +125,7 @@ Behaviors are split into **4 sections**, written as follows:
 
 You can omit these when you don't need them, but at least one of them is required for a behavior to do anything.
 
+---
 ## Hello World
 
 A simple Hello World behavior would look like this:
@@ -148,6 +150,7 @@ Finally, in the editor, attach Behavior.bigs (or Behaviour.bigs) to an object in
 
 When you now run your program, `Hello World!` will appear in the console! Very exciting.
 
+---
 ## Parameters
 Parameters allow you to reuse and alter a value by it's label.<br>
 You can think of parameters like an envelope with a written label on it, and the stuff inside is it's value.<br>
@@ -226,6 +229,7 @@ This at it's current state is not super useful, however.<br>
 Since it's in `--update` by itself, it will simply keep adding 1 to the value of `$coins` every frame.<br>
 Which is why we should move onto `if` statements!
 
+---
 ## `if` Statements
 An `if` statement is a way to only fire a set of actions when you want them to.<br>
 
