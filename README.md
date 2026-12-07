@@ -3,7 +3,7 @@
 </p>
 
 # BigEngine
-BigEngine is a humble cross-platform, 2D and 3D game engine written in C# using [Raylib](https://raylib.com/).<br>
+BigEngine is a cross-platform, 2D and 3D game/software engine written in C# and Raylib. A side project I'll hopefully finish one day.</p>
 <span>
 
 ![GitHub License](https://img.shields.io/github/license/39bigmarks/BigEngine?style=for-the-badge)
