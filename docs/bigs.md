@@ -196,7 +196,7 @@ Expected result:
 Hello, Greg :)
 ```
 
-To alter a property in code, simply:
+To alter a parameter in code, simply:
 
 ```bigs
 --update
@@ -247,7 +247,7 @@ if !condition: action
 For example, following the coin system, to increment coins _only_ when pressing E, you could do:
 
 ```bigs
---properties
+--parameters
 hidden $coins =0
 
 --update
@@ -264,10 +264,10 @@ For user input, these <code>if</code> statements always need to run in the <code
 Let's take this apart.
 
 ```bigs
---properties
+--parameters
 hidden $coins =0
 ```
-We're creating a property invisible to the editor labeled "coins", and initially setting it's value to 0.
+We're creating a parameter invisible to the editor labeled "coins", and initially setting it's value to 0.
 
 ```bigs
 --update
@@ -280,7 +280,7 @@ If you have, increment `$coins` by 1. Simple.
 To put the cherry on top, let's send some text to the console when you press E, like so:
 
 ```bigs
---properties
+--parameters
 hidden $coins =0
 
 --update
