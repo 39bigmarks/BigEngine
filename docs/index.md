@@ -2,7 +2,7 @@
 ```{toctree}
 :maxdepth: 2
 
-bigs
+bigs/bigs
 ```
 
 ### Welcome to BigEngine!

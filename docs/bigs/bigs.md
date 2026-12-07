@@ -1,4 +1,7 @@
 # Bigs — Engine-specific Scripting Language
+```{toctree}
+:maxdepth: 3
+```
 
 > [!WARNING]
 > Most of this is subject to change, as it's still in the designing phase. Take it all with a grain of salt.
