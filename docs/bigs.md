@@ -313,6 +313,8 @@ Coin collected! (2)
 
 ...which is not correct. The value would still be 3 at the end, but it ends up logging the coin's value before it's incremented.
 
+---
+
 ## Keyword Reference
 A reference for every keyword you can currently use.
 
@@ -404,14 +406,13 @@ Example: `inline moveX +5 && log Moved 5 spaces rightwards.`
 Closes the application.
 Usage: `quit`<br>
 
-<br>
-
-
+---
 
 <a id="built-in-params"></a>
 ## Built-in Parameter Reference
 A reference for every built-in parameter you can currently use.
 
+---
 <a id="fps"></a>
 ### `@fps`
 Current framerate.
@@ -421,6 +422,7 @@ Current framerate.
 #### Example output:
 `FPS: 60`
 
+---
 <a id="br"></a>
 ### `@br`
 Line break.
@@ -432,6 +434,7 @@ This is a
 line break.
 ```
 
+---
 <a id="wwidth"></a>
 ### `@wWidth`
 Pixel width of the program window.
@@ -440,6 +443,7 @@ Pixel width of the program window.
 #### Example output:
 `Window height: 800`
 
+---
 <a id="wheight"></a>
 ### `@wHeight`
 Pixel height of the program window.
@@ -448,6 +452,7 @@ Pixel height of the program window.
 #### Example output:
 `Window height: 600`
 
+---
 <a id="wsize"></a>
 ### `@wSize`
 Pixel size of the program window.
@@ -456,6 +461,7 @@ Pixel size of the program window.
 #### Example output:
 `Window height: <800, 600>`
 
+---
 <a id="wposx"></a>
 ### `@wPosX`
 Pixel X position of the program window.
@@ -464,6 +470,7 @@ Pixel X position of the program window.
 #### Example output:
 `Window X position: 560`
 
+---
 <a id="wposy"></a>
 ### `@wPosY`
 Pixel Y position of the program window.
@@ -472,6 +479,7 @@ Pixel Y position of the program window.
 #### Example output:
 `Window X position: 216`
 
+---
 <a id="wpos"></a>
 ### `@wPos`
 Pixel position of the program window.
@@ -480,6 +488,7 @@ Pixel position of the program window.
 #### Example output:
 `Window position: <560, 216>`
 
+---
 <a id="swidth"></a>
 ### `@sWidth`
 Pixel width of the screen.
@@ -489,6 +498,7 @@ Pixel width of the screen.
 #### Example output:
 `Screen width: 1920`
 
+---
 <a id="sheight"></a>
 ### `@sHeight`
 Pixel height of the screen.
@@ -498,6 +508,7 @@ Pixel height of the screen.
 #### Example output:
 `Screen height: 1080`
 
+---
 <a id="ssize"></a>
 ### `@sSize`
 Pixel size of the screen.
@@ -508,14 +519,16 @@ Pixel size of the screen.
 #### Example output:
 `Screen size: <1920, 1080>`
 
+---
 <a id="mouseposx"></a>
 ### `@mousePosX`
 Relative X position of the mouse.
 
 **Info:** This is relative to the bounds of the program window. If it is in windowed mode, this value will be negative when the mouse is to the left of the window.
-### Usage:
+#### Usage:
 - `log Mouse X position: @mousePosX`
 
+---
 <a id="mouseposy"></a>
 ### `@mousePosY`
 Relative Y position of the mouse.
@@ -524,18 +537,21 @@ Relative Y position of the mouse.
 #### Usage:
 - `log Mouse Y position: @mousePosY`
 
+---
 <a id="mouseabsposx"></a>
 ### `@mouseAbsPosX`
 Absolute X position of the mouse.
 #### Usage:
 - `log Mouse Absolute X position: @mouseAbsPosX`
 
+---
 <a id="mouseabsposy"></a>
 ### `@mouseAbsPosY`
 Absolute Y position of the mouse.
 #### Usage:
 - `log Mouse Absolute Y position: @mouseAbsPosY`
 
+---
 <a id="mousepos"></a>
 ### `@mousePos`
 Relative position of the mouse.
@@ -544,6 +560,7 @@ Relative position of the mouse.
 #### Example output:
 `Mouse position: <0, 0>`
 
+---
 <a id="mouseabspos"></a>
 ### `@mouseAbsPos`
 Absolute position of the mouse.
@@ -552,24 +569,28 @@ Absolute position of the mouse.
 #### Example output:
 `Mouse Absolute position: <560, 216>`
 
+---
 <a id="mouseDeltaX"></a>
 ### `@mouseDeltaX`
 X delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta X: @mouseDeltaX`
 
+---
 <a id="mouseDeltaY"></a>
 ### `@mouseDeltaY`
 Y delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta Y: @mouseDeltaY`
 
+---
 <a id="mouseDelta"></a>
 ### `@mouseDeltaX`
 Delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta: @mouseDelta`
 
+---
 <a id="dt"></a>
 ### `@dt`
 Frame time (Delta Time).
@@ -579,6 +600,7 @@ Frame time (Delta Time).
 #### Example output:
 `Frame time: 16.666667`
 
+---
 <a id="posx"></a>
 ### `@posX`
 X position of the attached object.
@@ -587,6 +609,7 @@ X position of the attached object.
 #### Example output:
 `X position: 2`
 
+---
 <a id="posy"></a>
 ### `@posY`
 Y position of the attached object.
@@ -595,6 +618,7 @@ Y position of the attached object.
 #### Example output:
 `Y position: 4`
 
+---
 <a id="posz"></a>
 ### `@posZ`
 Z position of the attached object.
@@ -603,6 +627,7 @@ Z position of the attached object.
 #### Example output:
 `Z position: 6`
 
+---
 <a id="sizex"></a>
 ### `@sizeX`
 X size of the attached object.
@@ -611,6 +636,7 @@ X size of the attached object.
 #### Example output:
 `X size: 2`
 
+---
 <a id="sizey"></a>
 ### `@sizeY`
 Y size of the attached object.
@@ -619,6 +645,7 @@ Y size of the attached object.
 #### Example output:
 `Y size: 4`
 
+---
 <a id="sizez"></a>
 ### `@sizeZ`
 Z size of the attached object.
@@ -627,6 +654,7 @@ Z size of the attached object.
 #### Example output:
 `Z size: 6`
 
+---
 <a id="pos"></a>
 ### `@pos`
 Position of the attached object.
@@ -635,6 +663,7 @@ Position of the attached object.
 #### Example output:
 `Position: <2, 4, 6>`
 
+---
 <a id="size"></a>
 ### `@size`
 Size of the attached object.
@@ -643,6 +672,7 @@ Size of the attached object.
 #### Example output:
 `Size: <2, 4, 6>`
 
+---
 <a id="math.tau"></a>
 ### `@MATH.tau`
 Mathematical constant Tau
@@ -651,6 +681,7 @@ Mathematical constant Tau
 #### Example output:
 `Tau: 6.283185`
 
+---
 <a id="math.pi"></a>
 ### `@MATH.pi`
 Mathematical constant Pi
@@ -659,6 +690,7 @@ Mathematical constant Pi
 #### Example output:
 `Pi: 3.141593`
 
+---
 <a id="math.e"></a>
 ### `@MATH.e`
 Mathematical constant E
@@ -667,6 +699,7 @@ Mathematical constant E
 #### Example output:
 `E: 2.718282`
 
+---
 <a id="esc"></a>
 ### `@\`
 Escape character
