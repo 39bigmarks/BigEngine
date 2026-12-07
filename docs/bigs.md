@@ -220,22 +220,27 @@ In this case, it will repeatedly log "You died!" in the console when that value 
 A reference for every keyword you can currently use.
 
 <a id="log"></a>
-### `log` - Logs a message in the console.
-Usage: `log Text`<br>
-Output: `Text`
-
-<a id="logwarn"></a>
-### `logwarn` - Logs a warning in the console.
-Usage: `logerr Text`<br>
-Output: `WARN: Text`
-
-<a id="logerr"></a>
-### `logerr` - Logs an error in the console.
-Usage: `logerr Text`<br>
-Output: `ERROR: Text`
+### `log`
+Logs a message in the console.
+#### Aliases:
+- `logwarn`: Logs a warning in the console.
+- `logerr`: Logs an error in the console.
+#### Usage:
+```bigs
+log Hello World
+logwarn Something might be happening!
+logerr We're doomed
+```
+#### Example output:
+```
+Hello World
+WARN: Something might be happening!
+ERROR: We're doomed
+```
 
 <a id="move"></a>
-### `move` - Moves the object attached to the behavior.
+### `move`
+Moves the object attached to the behavior.
 #### Aliases:
 - `pos`: Moves by every axis.
 - `posX`: Moves by the X axis only.
@@ -251,7 +256,8 @@ Output: `ERROR: Text`
 - `rotYZ *5` - Multiplies Y and Z axes by 5.<br>
 
 <a id="rot"></a>
-### `rot` - Rotates the object attached to the behavior. (Euler)
+### `rot`
+Rotates the object attached to the behavior. (Euler)
 #### Aliases:
 - `rot`: Rotates by every axis.
 - `rotX`: Rotates by the X axis only.
@@ -267,7 +273,8 @@ Output: `ERROR: Text`
 - `rotYZ ^5` - Exponents Y and Z axes by 5.<br>
 
 <a id="size"></a>
-### `size` - Scales the object attached to the behavior.
+### `size`
+Scales the object attached to the behavior.
 #### Aliases:
 - `size`: Scales by every axis.
 - `sizeX`: Scales by the X axis only.
@@ -284,17 +291,20 @@ Output: `ERROR: Text`
 - `sizeYZ *5` - Multiplies Y and Z axes by 5.<br>
 
 <a id="if"></a>
-### `if` - Fires an action depending on a condition.
+### `if`
+Fires an action depending on a condition.
 Usage: `if condition: action`<br>
 Example: `if @posY >0: moveY -0.05`<br>
 
 <a id="inline"></a>
-### `inline` - Fires a series of actions separated by `&&`.
+### `inline`
+Fires a series of actions separated by `&&`.
 Usage: `inline action && action && ...`<br>
 Example: `inline moveX +5 && log Moved 5 spaces rightwards.`
 
 <a id="quit"></a>
-### `quit` - Closes the application.
+### `quit`
+Closes the application.
 Usage: `quit`<br>
 
 <br>
@@ -304,7 +314,8 @@ Usage: `quit`<br>
 A reference for every built-in variable you can currently use.
 
 <a id="fps"></a>
-### `@fps` - Current framerate.
+### `@fps`
+Current framerate.
 #### Usage:
 - `log FPS: @fps`
 - `if @fps <60: log Conductor, we have a problem.`
@@ -312,7 +323,8 @@ A reference for every built-in variable you can currently use.
 `FPS: 60`
 
 <a id="br"></a>
-### `@br` - Line break.
+### `@br`
+Line break.
 #### Usage:
 - `log This is a@brline break.`
 #### Example output:
@@ -322,49 +334,56 @@ line break.
 ```
 
 <a id="wwidth"></a>
-### `@wWidth` - Pixel width of the program window.
+### `@wWidth`
+Pixel width of the program window.
 #### Usage:
 - `log Window width: @wWidth`
 #### Example output:
 `Window height: 800`
 
 <a id="wheight"></a>
-### `@wHeight` - Pixel height of the program window.
+### `@wHeight`
+Pixel height of the program window.
 #### Usage:
 - `log Window height: @wHeight`
 #### Example output:
 `Window height: 600`
 
 <a id="wsize"></a>
-### `@wSize` - Pixel size of the program window.
+### `@wSize`
+Pixel size of the program window.
 #### Usage:
 - `log Window height: @wSize`
 #### Example output:
 `Window height: <800, 600>`
 
 <a id="wposx"></a>
-### `@wPosX` - Pixel X position of the program window.
+### `@wPosX`
+Pixel X position of the program window.
 #### Usage:
 - `log Window X position: @wPosX`
 #### Example output:
 `Window X position: 560`
 
 <a id="wposy"></a>
-### `@wPosY` - Pixel Y position of the program window.
+### `@wPosY`
+Pixel Y position of the program window.
 #### Usage:
 - `log Window Y position: @wPosY`
 #### Example output:
 `Window X position: 216`
 
 <a id="wpos"></a>
-### `@wPos` - Pixel position of the program window.
+### `@wPos`
+Pixel position of the program window.
 #### Usage:
 - `log Window position: @wPos`
 #### Example output:
 `Window position: <560, 216>`
 
 <a id="swidth"></a>
-### `@sWidth` - Pixel width of the screen.
+### `@sWidth`
+Pixel width of the screen.
 **Info:** The screen used will be the one that the program is currently occupying.
 #### Usage:
 - `log Screen width: @sWidth`
@@ -372,7 +391,8 @@ line break.
 `Screen width: 1920`
 
 <a id="sheight"></a>
-### `@sHeight` - Pixel height of the screen.
+### `@sHeight`
+Pixel height of the screen.
 **Info:** The screen used will be the one that the program is currently occupying.
 #### Usage:
 - `log Screen height: @sHeight`
@@ -380,7 +400,9 @@ line break.
 `Screen height: 1080`
 
 <a id="ssize"></a>
-### `@sSize` - Pixel size of the screen.
+### `@sSize`
+Pixel size of the screen.
+
 **Info:** The screen used will be the one that the program is currently occupying.
 #### Usage:
 - `log Screen size: @sSize`
@@ -388,58 +410,70 @@ line break.
 `Screen size: <1920, 1080>`
 
 <a id="mouseposx"></a>
-### `@mousePosX` - Relative X position of the mouse.
+### `@mousePosX`
+Relative X position of the mouse.
+
 **Info:** This is relative to the bounds of the program window. If it is in windowed mode, this value will be negative when the mouse is to the left of the window.
 ### Usage:
 - `log Mouse X position: @mousePosX`
 
 <a id="mouseposy"></a>
-### `@mousePosY` - Relative Y position of the mouse.
+### `@mousePosY`
+Relative Y position of the mouse.
+
 **Info:** This is relative to the bounds of the program window. If it is in windowed mode, this value will be negative when the mouse is above the window.
 #### Usage:
 - `log Mouse Y position: @mousePosY`
 
 <a id="mouseabsposx"></a>
-### `@mouseAbsPosX` - Absolute X position of the mouse.
+### `@mouseAbsPosX`
+Absolute X position of the mouse.
 #### Usage:
 - `log Mouse Absolute X position: @mouseAbsPosX`
 
 <a id="mouseabsposy"></a>
-### `@mouseAbsPosY` - Absolute Y position of the mouse.
+### `@mouseAbsPosY`
+Absolute Y position of the mouse.
 #### Usage:
 - `log Mouse Absolute Y position: @mouseAbsPosY`
 
 <a id="mousepos"></a>
-### `@mousePos` - Relative position of the mouse.
+### `@mousePos`
+Relative position of the mouse.
 #### Usage:
 - `log Mouse position: @mousePos`
 #### Example output:
 `Mouse position: <0, 0>`
 
 <a id="mouseabspos"></a>
-### `@mouseAbsPos` - Absolute position of the mouse.
+### `@mouseAbsPos`
+Absolute position of the mouse.
 #### Usage:
 - `log Mouse Absolute position: @mouseAbsPos`
 #### Example output:
 `Mouse Absolute position: <560, 216>`
 
 <a id="mouseDeltaX"></a>
-### `@mouseDeltaX` - X delta displacement of the mouse.
+### `@mouseDeltaX`
+X delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta X: @mouseDeltaX`
 
 <a id="mouseDeltaY"></a>
-### `@mouseDeltaY` - Y delta displacement of the mouse.
+### `@mouseDeltaY`
+Y delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta Y: @mouseDeltaY`
 
 <a id="mouseDelta"></a>
-### `@mouseDeltaX` - Delta displacement of the mouse.
+### `@mouseDeltaX`
+Delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta: @mouseDelta`
 
 <a id="dt"></a>
-### `@dt` - Frame time (Delta Time).
+### `@dt`
+Frame time (Delta Time).
 #### Usage:
 - `log Frame time: @dt`
 - `if keydown w: movez +@dt`
@@ -447,84 +481,96 @@ line break.
 `Frame time: 16.666667`
 
 <a id="posx"></a>
-### `@posX` - X position of the attached object.
+### `@posX`
+X position of the attached object.
 #### Usage:
 - `log X position: @posX`
 #### Example output:
 `X position: 2`
 
 <a id="posy"></a>
-### `@posY` - Y position of the attached object.
+### `@posY`
+Y position of the attached object.
 #### Usage:
 - `log Y position: @posY`
 #### Example output:
 `Y position: 4`
 
 <a id="posz"></a>
-### `@posZ` - Z position of the attached object.
+### `@posZ`
+Z position of the attached object.
 #### Usage:
 - `log Z position: @posZ`
 #### Example output:
 `Z position: 6`
 
 <a id="sizex"></a>
-### `@sizeX` - X size of the attached object.
+### `@sizeX`
+X size of the attached object.
 #### Usage:
 - `log X size: @sizeX`
 #### Example output:
 `X size: 2`
 
 <a id="sizey"></a>
-### `@sizeY` - Y size of the attached object.
+### `@sizeY`
+Y size of the attached object.
 #### Usage:
 - `log Y size: @sizeY`
 #### Example output:
 `Y size: 4`
 
 <a id="sizez"></a>
-### `@sizeZ` - Z size of the attached object.
+### `@sizeZ`
+Z size of the attached object.
 #### Usage:
 - `log Z size: @sizeZ`
 #### Example output:
 `Z size: 6`
 
 <a id="pos"></a>
-### `@pos` - Position of the attached object.
+### `@pos`
+Position of the attached object.
 #### Usage:
 - `log Position: @pos`
 #### Example output:
 `Position: <2, 4, 6>`
 
 <a id="size"></a>
-### `@size` - Size of the attached object.
+### `@size`
+Size of the attached object.
 #### Usage:
 - `log Size: @size`
 #### Example output:
 `Size: <2, 4, 6>`
 
 <a id="math.tau"></a>
-### `@MATH.tau` - Mathematical constant Tau
+### `@MATH.tau`
+Mathematical constant Tau
 #### Usage:
 - `log Tau: @MATH.tau`
 #### Example output:
 `Tau: 6.283185`
 
 <a id="math.pi"></a>
-### `@MATH.pi` - Mathematical constant Pi
+### `@MATH.pi`
+Mathematical constant Pi
 #### Usage:
 - `log Pi: @MATH.pi`
 #### Example output:
 `Pi: 3.141593`
 
 <a id="math.e"></a>
-### `@MATH.e` - Mathematical constant E
+### `@MATH.e`
+Mathematical constant E
 #### Usage:
 - `log E: @MATH.e`
 #### Example output:
 `E: 2.718282`
 
 <a id="esc"></a>
-### `@\` - Escape character
+### `@\`
+Escape character
 #### Usage:
 - `log Escaped position: @@\pos`
 - `inline log Escaped &@\& ampersands!`
