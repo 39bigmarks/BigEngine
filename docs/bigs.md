@@ -91,7 +91,7 @@ One good text editor is [Notepad++](https://notepad-plus-plus.org/){:target="_bl
 
 Behaviors are structured into **3 sections**, written as follows:
 
-```
+```bigs
 --start
 ...
 
@@ -112,7 +112,7 @@ You can omit these when you don't need them, but at least one of them is require
 
 A simple Hello World behavior would look like this:
 
-```
+```bigs
 // Hello world script :)
 --start
 log Hello World!
@@ -157,7 +157,7 @@ etc.
 You can view a list of every built-in variable [here](#built-in-vars).
 
 To create or change a variable, the structure looks like this:
-```
+```bigs
 --start
 set $label: value
 ```
@@ -169,7 +169,7 @@ An `if` statement is a way to only fire a set of actions when you want them to.<
 
 For example, for an interaction key like E, you could do:
 
-```
+```bigs
 --update
 if keypress E: log Interaction detected!
 ```
@@ -181,7 +181,7 @@ Now this will only log "Interaction detected!" when you press the E key at any t
 
 You can also use `if` statements to compare a value, such as health:
 
-```
+```bigs
 // create a variable called "health", with a value of 100
 --start
 set $health 100
