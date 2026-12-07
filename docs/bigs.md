@@ -176,7 +176,7 @@ You can view a list of every built-in variable [here](#built-in-vars).
 To create or change a variable, the structure looks like this:
 ```bigs
 --start
-set $label: value
+set $label =value
 ```
 
 
@@ -205,7 +205,7 @@ You can also use `if` statements to compare a value, such as health:
 ```bigs
 // create a variable called "health", with a value of 100
 --start
-set $health 100
+set $health =100
 
 --update
 if $health =0: log You died!
