@@ -492,6 +492,7 @@ Pixel position of the program window.
 <a id="swidth"></a>
 ### `@sWidth`
 Pixel width of the screen.
+
 **Info:** The screen used will be the one that the program is currently occupying.
 #### Usage:
 - `log Screen width: @sWidth`
@@ -502,6 +503,7 @@ Pixel width of the screen.
 <a id="sheight"></a>
 ### `@sHeight`
 Pixel height of the screen.
+
 **Info:** The screen used will be the one that the program is currently occupying.
 #### Usage:
 - `log Screen height: @sHeight`
