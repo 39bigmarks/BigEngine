@@ -1,0 +1,30 @@
+; Menubar Items
+MenuItem.File=Archivo
+MenuItem.Edit=Edición
+MenuItem.View=Vista
+MenuItem.Help=Ayuda
+
+; Frame (# is replaced with count)
+Frame.DefaultName=Fotograma #
+
+; Default Object Names
+Object.Obj=Objeto
+Object.Camera=Cámara
+Object.Prop=Pieza
+Object.Sprite=Sprite
+Object.DirLight=Luz Direccional
+Object.PointLight=Luz Puntual
+Object.SpotLight=Luz Foco
+Object.AreaLight=Luz Área
+
+; Transform
+Transform=Transformación
+Transform.Position=Posición
+Transform.Rotation=Rotación
+Transform.Scale=Escala
+
+; Menu names
+Hierarchy=Jerarquía
+Inspector=Inspector
+Console=Consola
+FileManager=Administrador de archivos
