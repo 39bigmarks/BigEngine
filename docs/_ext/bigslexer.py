@@ -11,7 +11,7 @@ class BigsLexer(RegexLexer):
             (r"\s+", Text),
             (r"^//.*$", Comment.Single),
             (r"(?i)\b(^\s*if|inline|set)\b", Keyword),
-            (r"^\s*--(properties|start|update|end)", Keyword.Namespace),
+            (r"^\s*--(parameters|start|update|end)", Keyword.Namespace),
             (r"(?i)\b(quit|(move|rot|size)[XYZ]?|exposed|hidden)\b", Name.Function),
             (r"\b\d+(\.\d+)?\b", Number),
             (r"(?i)(key(?:up|down|release|press))(\s+)([a-z]|leftshift|rightshift|leftcontrol|rightcontrol|escape|space|backspace|enter|leftalt|rightalt|leftsuper|rightsuper|zero|one|two|three|four|five|six|seven|eight|nine|semicolon|equal|apostrophe|comma|minus|slash|tab|insert|delete|right|left|up|down|pageup|pagedown|home|end|capslock|scrolllock|numlock|printscreen|pause|f1|f2|f3|f4|f5|f6|f7|f8|f9|f10|f11|f12|keyboardmenu|leftbracket|rightbracket|backslash|grave|kp0|kp1|kp2|kp3|kp4|kp5|kp6|kp7|kp8|kp9|kpdecimal|kpdivide|kpmultiply|kpsubtract|kpadd|kpenter|kpequal|back|menu|volumeup|volumedown)", bygroups(Name.Function, Text, Keyword.Class)),
