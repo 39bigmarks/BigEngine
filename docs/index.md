@@ -15,5 +15,6 @@ So, with that in mind, I decided to invent my own game engine approach.
 ```{toctree}
 :hidden:
 
+index
 bigs
 ```
