@@ -597,7 +597,7 @@ Y delta displacement of the mouse.
 
 ---
 <a id="mouseDelta"></a>
-### `@mouseDeltaX`
+### `@mouseDelta`
 Delta displacement of the mouse.
 #### Usage:
 - `log Mouse Delta: @mouseDelta`
