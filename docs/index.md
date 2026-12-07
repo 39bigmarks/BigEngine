@@ -1,10 +1,4 @@
 # BigEngine Documentation
-```{toctree}
-:maxdepth: 2
-
-index
-bigs/bigs
-```
 
 ### Welcome to BigEngine!
 
@@ -17,3 +11,9 @@ Most of the design choices were based on my experience using software like VS202
 Notice how I said "based on _my experience_." There are lots of things I dislike about these programs, and with this project, I intended to remove a lot of the bloat and weird design choices that are both unfriendly to obviously beginners, but _also_ advanced users.
 
 So, with that in mind, I decided to invent my own game engine approach.
+
+```{toctree}
+:hidden:
+
+bigs
+```
