@@ -2,9 +2,7 @@
 ```{toctree}
 :maxdepth: 2
 
-installation
-usage
-api
+bigs
 ```
 
 ### Welcome to BigEngine!
