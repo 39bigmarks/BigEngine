@@ -2,7 +2,7 @@
 
 ---
 
-<h3 style="color:yellow">WARNING</h3>
+<h3 style="color:orange">WARNING</h3>
 Most of this is subject to change, as it's still in the designing phase. Take it all with a grain of salt.
 
 ---
@@ -14,7 +14,7 @@ In BigEngine, these are called "**Behaviors**", and are attached to objects.<br>
 
 ---
 
-<h3 style="color:lightgreen">TIP</h3>
+<h3 style="color:mediumseagreen">TIP</h3>
 Bigs is almost completely **case insensitive**, but the elements that _are_ case sensitive will be mentioned as such.
 
 ---
@@ -25,7 +25,7 @@ Fun fact: I chose the name "Bigs" cause I thought it was funny and sounds like S
 
 ---
 
-<h3 style="color:lightblue">NOTE</h3>
+<h3 style="color:mediumturquoise">NOTE</h3>
 `//` is the prefix for a comment, but it can only be added at the beginning of lines.<br>
 These docs are written assuming you have at least a little bit of knowledge about writing code. If you don't, don't worry! I try not to get too lost in the sauce.
 
@@ -133,7 +133,7 @@ log Hello World!
 
 ---
 
-<h3 style="color:lightgreen">TIP</h3>
+<h3 style="color:mediumseagreen">TIP</h3>
 `//` is the prefix for a comment, but it can only be added at the beginning of lines.<br>
 They are ignored by the application, and can be used to document your code.
 
@@ -193,7 +193,7 @@ if keypress E: log Interaction detected!
 
 ---
 
-<h3 style="color:lightblue">NOTE</h3>
+<h3 style="color:mediumturquoise">NOTE</h3>
 For user input, these `if` statements always need to run in the `--update` section, so that it can always perform the comparison.
 
 ---
